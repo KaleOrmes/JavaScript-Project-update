@@ -1,0 +1,70 @@
+.homehead, .acthead, .tvhead, .travhead, .leftbar, .rightbar {
+    text-align: center;
+    background-color: rgb(255, 73, 73);
+    font-size: 40px;
+}
+.pageheader h2 {
+    text-align: center;
+    font-size: 22px;
+}
+.homelinks, .actlinks, .travlinks, .tvlinks {
+    font-size: 22px;
+    text-align: center;
+    width: 98.85%;
+    background-color: rgb(255, 255, 255);
+    position: fixed;
+    z-index: 1;
+}
+body {
+    background-color:rgb(232, 101, 101);
+}
+.homeacts table {
+    margin: auto;
+    width: 45%;
+    font-size: 25px;
+    background-color: brown;
+    padding: 10px;
+    position:sticky;
+}
+#homeimg {
+    height: 300px;
+    width: 300px;
+}
+.homeacts {
+    text-align: center;
+}
+.footer {
+    height: 100px;
+    font-size: 20px;
+    background-color: rgb(255, 73, 73);
+    text-align: center;
+}
+.bronze img, .silver img, .gold img {
+    height: 300px;
+    width: 425px;
+}
+.bronze table, .silver table, .gold table {
+    margin: auto;
+    padding: 14px;
+    font-size: 25px;
+}
+.bronze table{
+    background-color: rgb(112, 80, 33);
+    width: 70%;
+}
+.silver table{
+    background-color: silver;
+    width: 70%;
+}
+.gold table{
+    background-color: gold;
+    width: 70%;
+}
+.bronze h1, .silver h1, .gold h1 {
+    text-align: center;
+    font-size: 40px;
+}
+.tvhead a, .acthead a, .travhead a {
+    font-size: 20px;
+    text-align: center;
+}

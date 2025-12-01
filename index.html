@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>My CSS Homepage</title>
+    <script>
+        var name = prompt("What is your name?");
+        if (name) {
+            alert("Hello, " + name + "! Welcome to my homepage!");
+        } else {
+            alert("Hello! Welcome to my homepage!");
+        }
+        function changeColor(section) {
+            var color = prompt("Enter a color (name or hex code):");
+            alert("You have changed one of the background colors to " + color + "!");
+            if (color) {
+                if (section === 'square1') {
+                    document.body.style.backgroundColor = color;
+                } else if (section === 'square2') {
+                    document.querySelector('.homehead').style.backgroundColor = color;
+                    document.querySelector('.footer').style.backgroundColor = color;
+                } else if (section === 'square3') {
+                    document.querySelector('.acitivity').style.backgroundColor = color;
+                    document.querySelector('.travel').style.backgroundColor = color;
+                    document.querySelector('.show').style.backgroundColor = color;
+                }
+            }
+        }
+        function greetUser() {
+            this.alert("Hello, " + name + "! Welcome to my homepage!");
+        }
+    </script>
+</head>
+<body>
+    <table class="homelinks">
+        <th><a id="activities" href="activities.html">Activities</a></th>
+        <th><a id="travels" href="travels.html">Travels</a></th>
+        <th><a id="shows" href="tv.html">Shows</a></th>
+    </table>
+
+
+    <div class = "homehead">
+        <br>
+        <h1 id="welcome">Welcome to my CSS homepage!</h1>
+        <h2>Here are a few pages about myself...</h2>
+        <br>
+    </div>
+    <br><br>
+
+
+    <div class="homeacts">
+        <h1><a href="activities.html">Activities</a></h1>
+        <table class="acitivity">
+            <th><img id="homeimg" src="https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/9c3a3179-86dd-4ccf-ba6d-be504627ccc3.png" alt="Sport Althletes shaped as an 'S'"></th>
+            <th><p>This page hold a couple of the sports that I find fun! Feel free to check out my top 3! <br> This page talks about how I got into running, skiing, as well as cornhole and how they became my favorites!</p></td>
+        </table>
+
+
+        <br><br>
+        <h1><a href="travels.html">Travels</a></h1>
+        <table class="travel">
+            <th><p>This page hold a couple of my favorite travels i've been through! Come see the top 3! <br> This page talks about when I traveled to these places that I have been able to cherish for the whole life so far and what made them so much fun!</p></td>
+            <th><img id="homeimg" src="https://t4.ftcdn.net/jpg/00/65/48/25/360_F_65482539_C0ZozE5gUjCafz7Xq98WB4dW6LAhqKfs.jpg" alt="A bunch of popular places on the planet into one picture with planes flying above"></th>
+        </table>
+
+
+        <br><br>
+        <h1><a href="tv.html">Television/Shows</a></h1>
+        <table class="show">
+            <th><img id="homeimg" src="https://p16-capcut-sign-sg.ibyteimg.com/tos-alisg-v-3741c700-sg/ocpjf5gobHIfBlGVAnrJJXECODCSeTAC5zAQ3T~tplv-4d650qgzx3-image.image?lk3s=2d54f6b1&x-expires=1791226270&x-signature=Fj7JwefFC1iRy6bVqq4UvCKKl2U%3D" alt="The netflix loading screen"></th>
+            <th><p>This page hold a couple of my favorite tv shows now and as a kid! <br> This page talks about the different shows that I watched growing up and how I still remember them today because they were that fun to watch!</p></td>
+        </table>
+
+
+    </div>
+    <br><br><br>
+    <div class="footer">
+        <p><br>All content made by Kale Ormes for the CSS project for Mr. Tribolet<br></p>
+        <div>
+            <button class="button" onclick="changeColor('square1')">Change background Color </button>
+            <button class="button" onkeydown="changeColor('square2')">Change header footer Color (click and press down any key)</button>
+            <button class="button" onclick="changeColor('square3')">Change site background Color</button>
+        </div>
+    </div>
+</body>
+</html>
